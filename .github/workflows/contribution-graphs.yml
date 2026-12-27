@@ -1,0 +1,47 @@
+name: Update contribution graphs
+
+on:
+  schedule:
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-graphs
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            img/snake/snake.svg?color_snake=#D7263D&color_dots=#EAD9B0,#F4A9B8,#EE6B7E,#D7263D,#8F1224
+            img/snake/snake-dark.svg?color_snake=#F4EAD5&color_dots=#2A2620,#6E1423,#A11C30,#D7263D,#FF6B7E
+      - name: Generate contribution pacman
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: pacman
+      - name: Move pacman output to README path
+        run: |
+          mkdir -p img/pacman
+          cp dist/pacman-contribution-graph.svg img/pacman/pacman-contribution-graph.svg
+          cp dist/pacman-contribution-graph-dark.svg img/pacman/pacman-contribution-graph-dark.svg
+          rm -rf dist
+      - name: Commit updated graphs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img/snake/snake.svg img/snake/snake-dark.svg img/pacman/pacman-contribution-graph.svg img/pacman/pacman-contribution-graph-dark.svg
+          if git diff --cached --quiet; then echo "No graph changes."; exit 0; fi
+          git commit -m "chore: update contribution snake and pacman [skip ci]"
+          git push
