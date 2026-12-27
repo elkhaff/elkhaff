@@ -4,7 +4,11 @@
 
 # ELKAFF!
 
-<img src="https://readme-typing-svg.demolab.com?font=Grandstander&weight=600&size=22&pause=1000&color=1C1A17&background=F4EAD500&center=true&vCenter=true&width=640&lines=Hobbyist+Coder+from+Indonesia;I+build+bots%2C+websites+%26+Android+apps;Not+a+professional.+Just+someone+who+ships." alt="Typing intro" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Grandstander&weight=600&size=22&pause=1000&color=F4EAD5&center=true&vCenter=true&width=640&lines=Hobbyist+Coder+from+Indonesia;I+build+bots%2C+websites+%26+Android+apps;Not+a+professional.+Just+someone+who+ships." />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Grandstander&weight=600&size=22&pause=1000&color=1C1A17&center=true&vCenter=true&width=640&lines=Hobbyist+Coder+from+Indonesia;I+build+bots%2C+websites+%26+Android+apps;Not+a+professional.+Just+someone+who+ships." />
+  <img src="https://readme-typing-svg.demolab.com?font=Grandstander&weight=600&size=22&pause=1000&color=D7263D&center=true&vCenter=true&width=640&lines=Hobbyist+Coder+from+Indonesia;I+build+bots%2C+websites+%26+Android+apps;Not+a+professional.+Just+someone+who+ships." alt="Typing intro" />
+</picture>
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-elkaff.is--a.dev-D7263D?style=flat-square&labelColor=1C1A17)](https://elkaff.is-a.dev) [![Discord](https://img.shields.io/badge/DISCORD-The_Hideout-F4EAD5?style=flat-square&labelColor=1C1A17&logo=discord&logoColor=white)](https://discord.gg/QREBMTQ3Tp) [![TikTok](https://img.shields.io/badge/TIKTOK-%40elkaff27-F4EAD5?style=flat-square&labelColor=1C1A17&logo=tiktok&logoColor=white)](https://tiktok.com/@elkaff27) [![Instagram](https://img.shields.io/badge/INSTAGRAM-%40elk__aff-F4EAD5?style=flat-square&labelColor=1C1A17&logo=instagram&logoColor=white)](https://instagram.com/elk_aff) [![Support](https://img.shields.io/badge/SUPPORT-penggemar.id-D7263D?style=flat-square&labelColor=1C1A17)](https://penggemar.id/elkaff_void/donate)
 
